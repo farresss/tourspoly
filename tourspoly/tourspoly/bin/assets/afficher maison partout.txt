@@ -1,0 +1,26 @@
+dessiner gare                                  ---------- check 
+desinner casse chance et fortune               ---------- check  
+
+système de deux dé                             ___________ check  
+
+regler prombleme non de rue trop grand         ----------- check
+
+afficher tout dans zoom les case prison et …   ---check Amelio poss gare,chan et fortu  
+
+ameliorer l affichage des joueur               -----check magnifique 
+
+ameliorer l affichage maison hotel             --------- check                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+faire système fin de partie ----------check
+
+
+
+
+afficher les petites en case sur deux lignes  
+
+faire système boite de dialogue pour les carte 
+
+changer aléatoires des case 
+
+
+
+
